@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Basic Page Needs
+================================================== -->
+  <meta charset="utf-8">
+  <title>Data Pendidikan Kemendikdasmen</title>
+
+  <!-- Mobile Specific Metas
+================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Data Referensi - Pusdatin Kemdikbudristek">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name=author content="Themefisher">
+  <meta name=generator content="Themefisher Constra HTML Template v1.0">
+  <meta name="Description" content="Pusdatin Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi">
+  <meta name="Keywords" content="Pusdatin, Data Referensi Pendidikan">
+
+  <!-- Favicon
+================================================== -->
+  <link rel="icon" type="image/png" href="https://referensi.data.kemendikdasmen.go.id/template/images/logotut.png">
+
+  <!-- CSS
+================================================== -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/plugins/bootstrap/bootstrap.min.css">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/plugins/fontawesome/css/all.min.css">
+  <!-- DataTables -->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/css/jquery.dataTables.min.css">
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/css/responsive.dataTables.min.css">
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/css/fixedColumns.dataTables.min.css">
+  <!-- Animation -->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/plugins/animate-css/animate.css">
+  <!-- slick Carousel -->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/plugins/slick/slick.css">
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/plugins/slick/slick-theme.css">
+  <!-- Colorbox -->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/plugins/colorbox/colorbox.css">
+  <!-- Template styles-->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/css/style.css?v4.3">
+  <!-- Custom styles-->
+  <link rel="stylesheet" href="https://referensi.data.kemendikdasmen.go.id/template/css/custom.css?v4.2">
+</head>
+
+<body>
+  <div class="body-inner">
+
+    <!-- Header start -->
+    <header id="header" class="header-one">
+      <div class="bg-white">
+        <div class="containerlogo">
+          <div class="logo-area">
+            <div class="row align-items-center">
+              <div>
+                <a href="https://referensi.data.kemendikdasmen.go.id/">
+                  <img style="max-width:320px" src="https://referensi.data.kemendikdasmen.go.id/template/images/logodatarefnewok.png?v2.0" alt="logo">
+                </a>
+              </div><!-- logo end -->
+
+
+            </div><!-- logo area end -->
+
+          </div><!-- Row end -->
+        </div><!-- Container end -->
+      </div>
+
+      <div class="site-navigation">
+        <div class="containerlogo">
+          <div class="row">
+            <div class="col-lg-12">
+              <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div id="navbar-collapse" class="collapse navbar-collapse">
+                  <ul class="nav navbar-nav mr-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="https://referensi.data.kemendikdasmen.go.id/">Beranda</a></li>
+                    <li class="nav-item dropdown">
+                      <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Data Pendidikan <i class="fa fa-angle-down"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li class="dropdown-submenu">
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown">Satuan Pendidikan</a>
+                          <ul class="dropdown-menu">
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/paud">Pendidikan Anak Usia Dini (PAUD)</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas">Pendidikan Dasar (Dikdas)</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikmen">Pendidikan Menengah (Dikmen)</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikti">Pendidikan Tinggi (Dikti)</a></li>
+                            <li2><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikmas">Pendidikan Masyarakat (Dikmas)</a></li2>
+                            <li><a class="redlink" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/tidakupdate">Residu Update Data</a></li>
+                            <li><a class="redlink" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/tidakaktif">Residu Tidak Aktif</a></li>
+                            <!-- <lib><span style="font-weight:bold;font-family: Montserrat;font-size: 12px;">RESIDU SATUAN PENDIDIKAN</span></lib> -->
+                            <!-- <li><a href="">Residu Satuan Pendidikan</a></li> -->
+
+                          </ul>
+                        </li>
+                        <li>
+                          <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/yayasan">Yayasan Pendidikan</a>
+                        </li>
+                        <li class="dropdown-submenu">
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown">Program / Layanan</a>
+                          <ul class="dropdown-menu">
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/program/paud">Paud</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/program/kesetaraan">Kesetaraan</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/program/terampil">Keterampilan Kerja</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/program/slb">Sekolah Luar Biasa</a></li>
+                            <!-- <li><span style="font-weight:bold;font-family: Montserrat;font-size: 12px;">KETRAMPILAN KERJA</span></li> -->
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Data Kebudayaan dan Kebahasaan <i class="fa fa-angle-down"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                                                <li class="dropdown-submenu">
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown">Data Kebahasaan</a>
+                          <ul class="dropdown-menu">
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/kebahasaan/bahasadaerah">Bahasa Daerah</a></li>
+                            <li><a href="https://referensi.data.kemendikdasmen.go.id/kebahasaan/komunitasbahasa">Komunitas Bahasa/Sastra</a></li>
+                          </ul>
+                        </li>
+                        <!-- <li><span style="font-weight:bold;font-family: Montserrat;font-size: 12px;">WARISAN BUDAYA TAK BENDA</span></li> -->
+                      </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="https://referensi.data.kemendikdasmen.go.id/pustaka">Pustaka</a></li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+            <!--/ Col end -->
+          </div>
+          <!--/ Row end -->
+
+                      <div class="nav-search">
+              <span>Cari Sekolah/NPSN &nbsp;&nbsp;&nbsp;<i class="fa fa-search"></i></span>
+            </div>
+            <div class="search-block" style="display: none;">
+              <label for="search-field" class="w-100 mb-0">
+                <input type="text" class="form-control" id="search-field" placeholder="Ketik Nama Sekolah / NPSN">
+                <button onclick="yukcari()" class="search-ok">Cari</button>
+              </label>
+              <span class="search-close">&times;</span>
+            </div>
+                    <!-- Site search end -->
+        </div>
+        <!--/ Container end -->
+
+      </div>
+      <!--/ Navigation end -->
+    </header>
+    <!--/ Header end -->
+
+    <div id="page-container">
+      <div id="content-wrap">
+        <div class="breadcrumps"><a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas">Indonesia</a>
+    >> <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas/010000/1/all/all/all">Prov. D.K.I. Jakarta</a>    >> <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas/016000/2/all/all/all">Kota Adm. Jakarta Pusat</a>    >> Kec. Johar Baru</div>
+<div class="judulatas">DAFTAR SATUAN PENDIDIKAN (SEKOLAH) DIKDAS PER KEC. JOHAR BARU</div>
+<div class="card-body p-0">
+    <center>
+        <select class="combobox1" id="jalur_pendidikan" name="jalur_pendidikan">
+            <option selected value="all">-Semua Jalur-</option>
+            <option  value="jf">Jalur Formal</option>
+            <option  value="jn">Jalur Nonformal</option>
+        </select>
+        <div id="dbentukpendidikan" style="display:inline-block;">
+            <select class="combobox1" id="bentuk_pendidikan" name="bentuk_pendidikan">
+                <option selected value="all">-Semua Bentuk-</option>
+                                    <option  value="5">SD</option>
+                                    <option  value="6">SMP</option>
+                                    <option  value="9">MI</option>
+                                    <option  value="10">MTs</option>
+                                    <option  value="36">SMPTK</option>
+                                    <option  value="38">SDTK</option>
+                                    <option  value="53">SPK SD</option>
+                                    <option  value="54">SPK SMP</option>
+                                    <option  value="58">Adi W P</option>
+                                    <option  value="59">Madyama W P</option>
+                                    <option  value="62">Mula Dhammasekha</option>
+                                    <option  value="63">Muda Dhammasekha</option>
+                                    <option  value="67">PDF Ula</option>
+                                    <option  value="68">PDF Wustha</option>
+                                    <option  value="70">SPM Ula</option>
+                                    <option  value="71">SPM Wustha</option>
+                                    <option  value="74">Adi Widyalaya</option>
+                                    <option  value="75">Madyama Widyalaya</option>
+                            </select>
+        </div>
+        <div id="cbok2" style="display:inline-block;">
+            <select class="combobox1" id="status_sekolah" name="status_sekolah">
+                <option selected value="all">-Semua Status-</option>
+                <option  value="s1">Negeri</option>
+                <option  value="s2">Swasta</option>
+            </select>
+        </div>
+        <button onclick="filterdata()" class="tb_utama" type="button">
+            Terapkan
+        </button>
+    </center>
+    <div style="margin:30px;">
+        <div class="">
+            <table class="table table-striped" id='table1'>
+                <thead>
+                    <tr>
+                        <th width="10px">No</th>
+                        <th>NPSN</th>
+                        <th>Nama Satuan Pendidikan</th>
+                        <th>Alamat</th>
+                        <th width='180px'>Kelurahan</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                            <tr>
+                            <td align="right">1</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/60706383">60706383</a></td>
+                            <td>MIN 2 JAKARTA</td>
+                            <td>Jl Johar Baru Utara 1 No 50</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">2</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/60706384">60706384</a></td>
+                            <td>MIS AL ITTIHADIYAH</td>
+                            <td>Tanah Tinggi IV / 5 Rt 011/06</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">3</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/70026073">70026073</a></td>
+                            <td>MTs CORDOVA</td>
+                            <td>l. Letjend Soeprapto No.1, RT.1/RW.1</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">4</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20178144">20178144</a></td>
+                            <td>MTSN 9 JAKARTA</td>
+                            <td>Jl. Johar Baru Utara I No. 50</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">5</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104721">20104721</a></td>
+                            <td>SD AL ITTIHADIYAH</td>
+                            <td>Jl. Tanah Tinggi IV/5</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">6</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69996230">69996230</a></td>
+                            <td>SD Islam AM Fatwa</td>
+                            <td>Jalan Kramat Pulo Gundul No. K. 14-15</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">7</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104527">20104527</a></td>
+                            <td>SD NEGERI GALUR 03</td>
+                            <td>Jl. Kp. Rawa Tengah Rt 014/04</td>
+                            <td>Galur</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">8</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104540">20104540</a></td>
+                            <td>SD NEGERI JOHAR BARU 01 PAGI</td>
+                            <td>Jl. Percetakan Negara IV/ 8</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">9</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104541">20104541</a></td>
+                            <td>SD NEGERI JOHAR BARU 03</td>
+                            <td>Jl. Kramat Jaya Baru Blok H -1</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">10</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104542">20104542</a></td>
+                            <td>SD NEGERI JOHAR BARU 04</td>
+                            <td>Jl. Kramat Jaya Baru Blok H 1</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">11</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104544">20104544</a></td>
+                            <td>SD NEGERI JOHAR BARU 07 PAGI</td>
+                            <td>Jl. Percetakan Negara II</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">12</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104545">20104545</a></td>
+                            <td>SD NEGERI JOHAR BARU 09 PAGI</td>
+                            <td>Jl.Johar Baru Utara I No.21 RT.001 RW.005</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">13</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104546">20104546</a></td>
+                            <td>SD NEGERI JOHAR BARU 10 PAGI</td>
+                            <td>Jl. Mardani Raya No. 12 A</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">14</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104548">20104548</a></td>
+                            <td>SD NEGERI JOHAR BARU 13</td>
+                            <td>Jl. Kramat Jaya Gg. 8</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">15</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104550">20104550</a></td>
+                            <td>SD NEGERI JOHAR BARU 15</td>
+                            <td>JL. KRAMAT JAYA Gg. VIII RT. 012/001</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">16</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104552">20104552</a></td>
+                            <td>SD NEGERI JOHAR BARU 17</td>
+                            <td>Jl. Kramat Jaya Baru Gg. VIII</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">17</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104554">20104554</a></td>
+                            <td>SD NEGERI JOHAR BARU 19 PAGI</td>
+                            <td>Jl. Kramat Raya Gg. VIII, Rt. 013 Rw. 001</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">18</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104576">20104576</a></td>
+                            <td>SD NEGERI KAMPUNG RAWA 02</td>
+                            <td>Jl. Rawa Selatan III</td>
+                            <td>Kampung Rawa</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">19</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104699">20104699</a></td>
+                            <td>SD NEGERI TANAH TINGGI 03</td>
+                            <td>Jl. Tanah Tinggi II/8</td>
+                            <td>Tanah Tinggi</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">20</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104701">20104701</a></td>
+                            <td>SD NEGERI TANAH TINGGI 05 </td>
+                            <td>Jl. Tanah Tinggi II No. 8</td>
+                            <td>Tanah Tinggi</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">21</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104704">20104704</a></td>
+                            <td>SD NEGERI TANAH TINGGI 09</td>
+                            <td>Jl. Kramat Pulo Gundul III</td>
+                            <td>Tanah Tinggi</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">22</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104706">20104706</a></td>
+                            <td>SD NEGERI TANAH TINGGI 11 PAGI</td>
+                            <td>Jl. Tanah Tinggi I/2</td>
+                            <td>Tanah Tinggi</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">23</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104799">20104799</a></td>
+                            <td>SD PASKALIS I</td>
+                            <td>Jl. Bala Dewa F.16</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">24</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104834">20104834</a></td>
+                            <td>SD UMUM</td>
+                            <td>Jl. Kramat Jaya Baru Blok I/1</td>
+                            <td>Johar Baru</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">25</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104525">20104525</a></td>
+                            <td>SDN GALUR 01</td>
+                            <td>Jl. KAMPUNG RAWA TENGAH Gg.Kwista RT.014/004</td>
+                            <td>Galur</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">26</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104559">20104559</a></td>
+                            <td>SDN Johar Baru 29 Pg.</td>
+                            <td>Jl. Percetakan Negara II A</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">27</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104697">20104697</a></td>
+                            <td>SDN Tanah Tinggi 01</td>
+                            <td>Jl. Tanah Tinggi I Gg. II Kec.Johar Baru</td>
+                            <td>Tanah Tinggi</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">28</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104734">20104734</a></td>
+                            <td>SDS Cahaya Islam</td>
+                            <td>Jl. Percetakan Negara I No. L 25</td>
+                            <td>Johar Baru</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">29</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20104796">20104796</a></td>
+                            <td>SDS PUI</td>
+                            <td>Jl. Galur Jaya No. 16</td>
+                            <td>Galur</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">30</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20106360">20106360</a></td>
+                            <td>SMP ISLAM AL JIHAD</td>
+                            <td>Jl. Kramat Jaya Baru NO 38</td>
+                            <td>Johar Baru</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">31</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20106363">20106363</a></td>
+                            <td>SMP ISLAM MIFTAHUSSAADAH</td>
+                            <td>Jl. Mardani Raya No. 37</td>
+                            <td>Johar Baru</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">32</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20100230">20100230</a></td>
+                            <td>SMP Negeri 156</td>
+                            <td>Jl. Kramat Pulo Gundul III, No. 4</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">33</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20100270">20100270</a></td>
+                            <td>SMP Negeri 28</td>
+                            <td>Jl. Mardani No.17</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">34</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20100256">20100256</a></td>
+                            <td>SMP NEGERI 76 JAKARTA</td>
+                            <td>Jl. Percetakan Negara II</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">35</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20106426">20106426</a></td>
+                            <td>SMP PASKALIS 1</td>
+                            <td>Jl. Kresna No.22</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">36</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20106420">20106420</a></td>
+                            <td>SMP PGRI 25</td>
+                            <td>Jl. Percetakan Negara I</td>
+                            <td>Johar Baru</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">37</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20106442">20106442</a></td>
+                            <td>SMP YWPM</td>
+                            <td>Jalan Tanah Tinggi IV/5</td>
+                            <td>Tanah Tinggi</td>
+                            <td>SWASTA</td>
+                        </tr>
+                                            <tr>
+                            <td align="right">38</td>
+                            <td class="link1"><a target="_blank" href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20100236">20100236</a></td>
+                            <td>SMPN 2 JAKARTA</td>
+                            <td>Jl. Mardani Raya</td>
+                            <td>Johar Baru</td>
+                            <td>NEGERI</td>
+                        </tr>
+                                    </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+      </div>
+
+      <footer id="footer" class="footer bg-overlay">
+        <div class="copyright">
+          <span>Pusdatin &copy; Kemendikdasmen <script>
+              document.write(new Date().getFullYear())
+            </script></span>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Javascript Files
+  ================================================== -->
+
+    <!-- initialize jQuery Library -->
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/plugins/jQuery/jquery.min.js"></script>
+    <!-- <script src="https://referensi.data.kemendikdasmen.go.id/template/js/jquery-3.5.1.js"></script> -->
+    <!-- Bootstrap jQuery -->
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/plugins/bootstrap/bootstrap.min.js" defer></script>
+    <!-- DataTables -->
+
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/js/jquery.dataTables.min.js"></script>
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/js/dataTables.responsive.min.js"></script>
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/js/dataTables.fixedColumns.min.js"></script>
+
+    <!-- Slick Carousel -->
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/plugins/slick/slick.min.js"></script>
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/plugins/slick/slick-animation.min.js"></script>
+    <!-- Color box -->
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/plugins/colorbox/jquery.colorbox.js"></script>
+    <!-- shuffle -->
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/plugins/shuffle/shuffle.min.js" defer></script>
+
+
+
+    <!-- Template custom -->
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/js/script.js"></script>
+    <script src="https://referensi.data.kemendikdasmen.go.id/template/js/custom.js"></script>
+
+    <script>
+    $(document).ready(function() {
+        $('#table1').DataTable({
+            responsive: true,
+            columnDefs: [{
+                responsivePriority: 1,
+                targets: 1
+            }, ]
+        });
+    });
+
+    $(document).on('change', '#jalur_pendidikan', function() {
+        getdaftarbentuk();
+    });
+
+    function getdaftarbentuk() {
+        isihtml1 = '<select class="combobox1" id="bentuk_pendidikan" name="bentuk_pendidikan">' +
+            '<option value="all">.. tunggu ..</option>';
+        isihtml3 = '</select>';
+        $('#dbentukpendidikan').html(isihtml1 + isihtml3);
+        $.ajax({
+            type: 'GET',
+            data: {
+                jalurpendidikan: $('#jalur_pendidikan').val(),
+                tingkat: 'DIKDAS'
+            },
+            dataType: 'json',
+            cache: false,
+            url: 'https://referensi.data.kemendikdasmen.go.id/pendidikan/getbentukpendidikan',
+            success: function(result) {
+                // alert ($('#jalur_pendidikan').val());
+                isihtml1 = '<select class="combobox1" id="bentuk_pendidikan" name="bentuk_pendidikan">' +
+                    '<option value="all">-Semua Bentuk-</option>';
+                isihtml2 = "";
+                var total = 0;
+                $.each(result, function(i, result) {
+                    total++;
+                    isihtml2 = isihtml2 + "<option value='" + result.bentuk_pendidikan_id + "'>" + result.nama + "</option>";
+                });
+
+                $('.tb_utama').prop('disabled', false);
+                if (total == 0) {
+                    isihtml1 = '<select class="combobox1" id="bentuk_pendidikan" name="bentuk_pendidikan">' +
+                        '<option value="all">-tidak ada-</option>';
+                    $('.tb_utama').prop('disabled', true);
+                }
+
+                $('#dbentukpendidikan').html(isihtml1 + isihtml2 + isihtml3);
+            }
+        });
+    }
+
+    function filterdata() {
+        window.open("https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas/016004/3" + "/" + $('#jalur_pendidikan').val() +
+            "/" + $('#bentuk_pendidikan').val() + "/" + $('#status_sekolah').val(), target = "_self");
+    }
+</script>
+
+  </div><!-- Body inner end -->
+</body>
+
+</html>
+
+<script>
+  $("#search-field").bind("keypress", {}, keypressInBox);
+
+  function keypressInBox(e) {
+    var code = (e.keyCode ? e.keyCode : e.which);
+    if (code == 13) { //Enter keycode                        
+      e.preventDefault();
+      window.open("https://referensi.data.kemendikdasmen.go.id/pendidikan/cari/" + $("#search-field").val(), "_self");
+      // $("yourFormId").submit();
+    }
+  };
+
+  function yukcari() {
+    window.open("https://referensi.data.kemendikdasmen.go.id/pendidikan/cari/" + $("#search-field").val(), "_self");
+  }
+</script>
